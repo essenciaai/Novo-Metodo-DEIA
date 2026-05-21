@@ -1,0 +1,6 @@
+{
+  "name": "Metodo DEIA - Atendimento Inteligente",
+  "description": "Landing page profissional e consultiva para o Método DEIA da EssencIA Automações Inteligentes, voltada para clínicas médicas, odontológicas, estéticas e multidisciplinares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
